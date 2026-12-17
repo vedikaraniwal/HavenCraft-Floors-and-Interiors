@@ -2,18 +2,18 @@
 
 ### *Design your space. Define your lifestyle.*
 
-\<p align="center">
-&#x20; \<strong>A complete interactive home planning and interior design experience.\</strong>
-&#x20; \<br>
-&#x20; Create floors, shape room layouts, explore interior possibilities and turn an empty space into a home — all inside your browser.
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-Markup-e76f51?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Markup-e76f51?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-Styling-5271b4?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-5271b4?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Interactive-f0c75e?style=for-the-badge&logo=javascript&logoColor=222222](https://img.shields.io/badge/JavaScript-Interactive-f0c75e?style=for-the-badge\&logo=javascript\&logoColor=222222)" />
-&#x20; \<img src="[https://img.shields.io/badge/No_Frameworks-Vanilla_JS-b7c6a7?style=for-the-badge](https://img.shields.io/badge/No_Frameworks-Vanilla_JS-b7c6a7?style=for-the-badge)" />
-\</p>
+**A complete interactive home planning and interior design experience.**
+
+Create floors, shape room layouts, explore interior possibilities and turn an empty space into a home — all inside your browser.
+
+![HTML5](https://img.shields.io/badge/HTML5-Markup-e76f51?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-5271b4?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Interactive-f0c75e?style=for-the-badge&logo=javascript&logoColor=222222)
+![Vanilla JS](https://img.shields.io/badge/No_Frameworks-Vanilla_JS-b7c6a7?style=for-the-badge)
+
+</div>
 
 ---
 
@@ -28,14 +28,12 @@ No React. No Bootstrap. No backend. Just a carefully crafted frontend experience
 ## ✧ Features
 
 ### 01 — Your Home Dashboard
-
 - View your complete home planning summary.
 - Track total floors, rooms and built-up area.
 - Rename your residence.
 - Save your progress locally.
 
 ### 02 — Dynamic Floor Planner
-
 - Add as many floors as your design requires.
 - Create and delete rooms.
 - Customize room names, types and dimensions.
@@ -53,53 +51,21 @@ No React. No Bootstrap. No backend. Just a carefully crafted frontend experience
 Turn every room into a personalized space.
 
 **Bedroom**
-
-- Beds
-- Wardrobes
-- Dressing tables
+- Beds, wardrobes and dressing tables.
 
 **Living Room**
-
-- Sofas
-- Armchairs
-- Coffee tables
-- TVs and TV consoles
-- Bookshelves
+- Sofas, armchairs, coffee tables, TVs, TV consoles and bookshelves.
 
 **Kitchen**
-
-- Kitchen slabs
-- Stove / hob
-- Chimney
-- Refrigerator
-- Pantry cabinets
-- Kitchen sink
-- Washing machine
+- Kitchen slabs, stove/hob, chimney, refrigerator, pantry cabinets, kitchen sink and washing machine.
 
 **Bathroom**
-
-- Toilet seat
-- Shower
-- Bathtub
-- Washbasin
-- Bathroom cabinets
-- Mirrors
-- Towel racks
+- Toilet seat, shower, bathtub, washbasin, bathroom cabinets, mirrors and towel racks.
 
 **Decor & Accessories**
-
-- Wall art
-- Indoor plants
-- Floor lamps
-- Curtains
-- Rugs
-- Balcony planters
-- Swing chairs
+- Wall art, indoor plants, floor lamps, curtains, rugs, balcony planters and swing chairs.
 
 ### 04 — Furniture Customization
-
-Your furniture is not fixed in one position.
-
 - Drag objects to reposition them.
 - Resize using the scale control.
 - Rotate furniture to suit the layout.
@@ -110,7 +76,6 @@ Your furniture is not fixed in one position.
 - Explore different room viewing angles.
 
 ### 05 — Save & Export
-
 - Automatically save design data in browser LocalStorage.
 - Save your design manually.
 - Export a JSON summary of your home.
@@ -120,13 +85,13 @@ Your furniture is not fixed in one position.
 
 ## ◈ Technology Stack
 
-| Technology         | Purpose                                        |
-| ------------------ | ---------------------------------------------- |
-| HTML5              | Structure and layout                           |
-| CSS3               | Styling, responsive UI and visual effects      |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Structure and layout |
+| CSS3 | Styling, responsive UI and visual effects |
 | Vanilla JavaScript | Interactions, room management and design logic |
-| LocalStorage       | Saving project data                            |
-| Canvas             | Architectural visualization elements           |
+| LocalStorage | Saving project data |
+| Canvas | Architectural visualization elements |
 
 **Development philosophy:** Lightweight, framework-free and frontend-focused.
 
@@ -164,16 +129,11 @@ Your HavenCraft studio is ready.
 HavenCraft-Floors-and-Interiors/
 │
 ├── index.html
-│
 ├── css/
 │   └── style.css
-│
 ├── js/
 │   └── app.js
-│
 ├── assets/
-│   └── architectural-reference.png
-│
 └── README.md
 ```
 
@@ -191,4 +151,12 @@ HavenCraft was created to make that planning process visual, interactive and enj
 
 ---
 
-\<p align="center">   \<strong>HAVENCRAFT\</strong>   \<br>   \<em>Make room for imagination.\</em>   \<br>\<br>   Built with creativity using HTML, CSS & Vanilla JavaScript. \</p>
+<div align="center">
+
+**HAVENCRAFT**
+
+*Make room for imagination.*
+
+Built with creativity using HTML, CSS & Vanilla JavaScript.
+
+</div>
